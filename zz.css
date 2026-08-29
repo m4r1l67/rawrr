@@ -1,0 +1,67 @@
+body{
+    margin: 0;
+    
+
+}
+#background{
+    background-image: url(Pink%20aura%20wallpaper.jpg);
+     height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center center;
+    position: fixed;
+    top: 0;
+    z-index: -1;
+    
+}
+h1{
+        font-family: "Sour Gummy", sans-serif;
+    font-weight: 240;
+    font-size: 50px;
+      margin-block: 10px;
+    text-align-last: center;
+    color: #84133c;
+
+}
+p{
+        font-family: "Sour Gummy", sans-serif;
+    font-weight: 330;
+    font-size: 22px;
+      margin-block: 17px;
+    text-align-last: center;
+    color: #c04e7b;
+    
+}
+p{
+    text-align: left
+}
+.contenedor{
+    text-align-last: center;
+}
+.imagen{
+width: 450px;
+    margin-block: 10px;
+}
+h3{
+        font-family: "Sour Gummy", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+      margin-block: 17px;
+    text-align-last: center;
+    color: #8c3747;
+    
+}
+.boton-redireccion{
+    background-color: #561225;
+    border: none;
+    color:#ffff;
+    padding: 15px 32px;
+    text-decoration: none;
+    font-size: 1.4rem;
+    border-radius: 12px;
+    font-family: "Sour Gummy", sans-serif;
+    
+    
+    
+    
+}
